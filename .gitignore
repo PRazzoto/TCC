@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+output/
+results/
+.matplotlib-cache/
+.pytest_cache/
+
+# Local dataset imports. Keep raw data out of normal code commits unless
+# the project intentionally versions dataset files.
+data/ACT_10_9/

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wimans-end2end"
+version = "0.1.0"
+description = "WiMANS CSI signal separation and activity-analysis experiments"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+notebook = ["ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
