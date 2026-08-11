@@ -7,6 +7,18 @@ results/
 .matplotlib-cache/
 .pytest_cache/
 
+# Local thesis reports and planning notes. Keep them available on this machine,
+# but do not include generated Markdown/PDF documents in code commits.
+docs/
+.planning/
+
+# Generated Colab delivery artifacts. The source notebook remains versioned.
+colab_bundle/
+notebooks/ABRIR_E_RODAR_WIMANS_COLAB.ipynb
+
 # Local dataset imports. Keep raw data out of normal code commits unless
 # the project intentionally versions dataset files.
 data/ACT_10_9/
+data/wimans_subset/
+data/wimans_generalization_holdout/
+.tools/

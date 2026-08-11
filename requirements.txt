@@ -4,3 +4,7 @@ pandas
 scikit-learn
 matplotlib
 ipykernel
+imageio>=2.37,<3
+imageio-ffmpeg==0.6.0
+independent-vector-analysis==0.3.6
+kagglehub>=1.0,<2

@@ -1,0 +1,6 @@
+recording,person_slot,location,activity,start_s,end_s,confidence,notes
+act_100_36,1,d,stationary,0.000,0.601,0.90,"Seated before transition; reviewed at 20 FPS"
+act_100_36,1,d,stand_up,0.601,1.034,0.90,"First visible forward/upward transition through first fully upright frame; uncertainty approximately +/-0.033 s"
+act_100_36,1,d,stationary,1.034,3.000,0.90,"Standing after transition; reviewed at 20 FPS"
+act_100_36,2,e,stationary,0.000,3.000,0.95,"Foreground participant remains stationary; physical background control"
+act_100_36,3,a,walk,0.000,3.000,0.95,"Walking is visible from first through last frame; interval is left- and right-censored"

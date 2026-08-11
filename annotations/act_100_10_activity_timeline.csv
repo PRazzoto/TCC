@@ -1,0 +1,4 @@
+recording,person_slot,location,activity,start_s,end_s,confidence,notes
+act_100_10,1,b,stationary,0.000,3.000,0.95,"Foreground participant remains stationary; physical background control"
+act_100_10,2,c,walk,0.000,3.000,0.95,"Walking is visible from first through last frame; interval is left- and right-censored"
+act_100_10,3,d,rotation,0.000,3.000,0.95,"Body rotation is visible across the complete clip; interval is left- and right-censored"

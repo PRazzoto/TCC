@@ -1,0 +1,64 @@
+recording,person_slot,activity,frame_index,x0,y0,x1,y1,notes
+act_10_9,1,stand_up,0,0.635,0.430,0.705,0.665,Tight person-specific box
+act_10_9,1,stand_up,15,0.635,0.420,0.707,0.665,Tight person-specific box
+act_10_9,1,stand_up,30,0.636,0.380,0.710,0.680,Tight person-specific box
+act_10_9,1,stand_up,45,0.640,0.330,0.713,0.705,Tight person-specific box
+act_10_9,1,stand_up,60,0.640,0.320,0.716,0.730,Tight person-specific box
+act_10_9,1,stand_up,75,0.640,0.320,0.716,0.740,Tight person-specific box
+act_10_9,1,stand_up,89,0.638,0.320,0.714,0.740,Tight person-specific box
+act_10_9,2,stationary,0,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,15,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,30,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,45,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,60,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,75,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,2,stationary,89,0.765,0.230,0.930,0.765,Negative-control participant
+act_10_9,3,walk,0,0.475,0.340,0.535,0.665,Tight person-specific box
+act_10_9,3,walk,15,0.480,0.330,0.540,0.680,Tight person-specific box
+act_10_9,3,walk,30,0.480,0.340,0.540,0.700,Tight person-specific box
+act_10_9,3,walk,45,0.475,0.340,0.540,0.720,Tight person-specific box
+act_10_9,3,walk,60,0.465,0.320,0.535,0.770,Tight person-specific box
+act_10_9,3,walk,75,0.440,0.300,0.530,0.810,Tight person-specific box
+act_10_9,3,walk,89,0.400,0.290,0.520,0.840,Tight person-specific box
+act_100_36,1,stand_up,0,0.315,0.420,0.390,0.690,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,15,0.315,0.410,0.390,0.690,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,30,0.315,0.350,0.392,0.705,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,45,0.310,0.290,0.392,0.720,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,60,0.310,0.280,0.392,0.730,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,75,0.310,0.280,0.392,0.730,Tight person-specific box; corrected after overlay audit
+act_100_36,1,stand_up,89,0.310,0.280,0.392,0.730,Tight person-specific box; corrected after overlay audit
+act_100_36,2,stationary,0,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,15,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,30,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,45,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,60,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,75,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,2,stationary,89,0.040,0.155,0.255,1.000,Negative-control participant
+act_100_36,3,walk,0,0.620,0.360,0.680,0.665,Tight person-specific box
+act_100_36,3,walk,15,0.620,0.350,0.685,0.680,Tight person-specific box
+act_100_36,3,walk,30,0.620,0.340,0.690,0.700,Tight person-specific box
+act_100_36,3,walk,45,0.625,0.330,0.700,0.720,Tight person-specific box
+act_100_36,3,walk,60,0.635,0.320,0.720,0.760,Tight person-specific box
+act_100_36,3,walk,75,0.645,0.300,0.745,0.810,Tight person-specific box
+act_100_36,3,walk,89,0.655,0.290,0.785,0.850,Tight person-specific box
+act_100_10,1,stationary,0,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,15,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,30,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,45,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,60,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,75,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,1,stationary,89,0.765,0.145,0.940,1.000,Negative-control participant
+act_100_10,2,walk,0,0.475,0.330,0.535,0.665,Tight person-specific box
+act_100_10,2,walk,15,0.475,0.330,0.535,0.680,Tight person-specific box
+act_100_10,2,walk,30,0.475,0.330,0.540,0.700,Tight person-specific box
+act_100_10,2,walk,45,0.465,0.310,0.535,0.740,Tight person-specific box
+act_100_10,2,walk,60,0.445,0.290,0.535,0.790,Tight person-specific box
+act_100_10,2,walk,75,0.425,0.270,0.535,0.850,Tight person-specific box
+act_100_10,2,walk,89,0.405,0.250,0.540,0.920,Tight person-specific box
+act_100_10,3,rotation,0,0.310,0.365,0.385,0.670,Tight person-specific box
+act_100_10,3,rotation,15,0.310,0.360,0.390,0.680,Tight person-specific box
+act_100_10,3,rotation,30,0.305,0.350,0.395,0.700,Tight person-specific box
+act_100_10,3,rotation,45,0.305,0.350,0.395,0.710,Tight person-specific box
+act_100_10,3,rotation,60,0.305,0.345,0.395,0.720,Tight person-specific box
+act_100_10,3,rotation,75,0.305,0.345,0.395,0.720,Tight person-specific box
+act_100_10,3,rotation,89,0.305,0.345,0.395,0.720,Tight person-specific box

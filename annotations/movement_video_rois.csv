@@ -1,0 +1,10 @@
+recording,person_slot,activity,x0,y0,x1,y1,notes
+act_10_9,1,stand_up,0.56,0.32,0.72,0.90,"Path-covering ROI for seated-to-standing participant at middle right"
+act_10_9,2,stationary,0.77,0.17,1.00,1.00,"Negative-control ROI for stationary foreground participant"
+act_10_9,3,walk,0.28,0.28,0.57,1.00,"Complete rear-to-front walking path"
+act_100_36,1,stand_up,0.30,0.30,0.51,0.92,"Path-covering ROI for seated-to-standing participant at middle left"
+act_100_36,2,stationary,0.00,0.13,0.26,1.00,"Negative-control ROI for stationary foreground participant"
+act_100_36,3,walk,0.55,0.27,0.84,1.00,"Complete rear-to-front walking path"
+act_100_10,1,stationary,0.73,0.12,1.00,1.00,"Negative-control ROI for stationary foreground participant"
+act_100_10,2,walk,0.37,0.25,0.63,1.00,"Complete rear-to-front walking path"
+act_100_10,3,rotation,0.24,0.25,0.43,0.90,"Path-covering ROI for rotating participant at rear left"
