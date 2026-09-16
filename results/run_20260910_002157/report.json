@@ -1,0 +1,11 @@
+{
+    "data_hora": "20260910_002157",
+    "limite_arquivos": 30,
+    "algoritmos_pre_processamento": [
+        "apply_imputation",
+        "apply_log_compression"
+    ],
+    "extrator_caracteristicas": "Medias Estatisticas Globais (mean, var, max, min)",
+    "modelo_classificacao": "Random Forest (n_estimators=100)",
+    "acuracia_global": "0.00%"
+}

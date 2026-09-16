@@ -1,0 +1,12 @@
+{
+    "data_hora": "20260913_173328",
+    "algoritmos_pre_processamento": [
+        "apply_imputation",
+        "apply_log_compression",
+        "apply_linear_detrending",
+        "apply_clipping"
+    ],
+    "extrator_caracteristicas": "Medias Estatisticas Globais (mean, var, max, min)",
+    "modelo_classificacao": "Random Forest (n_estimators=100)",
+    "acuracia_global": "12.72%"
+}
