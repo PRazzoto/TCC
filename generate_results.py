@@ -19,23 +19,13 @@ def generate_results(df_test, metadata, results_dir):
     with open(report_path, "w", encoding="utf-8") as f:
         json.dump(metadata, f, indent=4, ensure_ascii=False)
 
-    # 'Acurácia por Quantidade de Usuários' estava removido daqui porque o
-    # pipeline antigo era restrito a number_of_users == 1 (sempre uma única
-    # barra, sem informação). Agora que df_test vem de process_labels_holdout
-    # (2, 4 ou 5 usuários simultâneos por gravação), a coluna volta a variar
-    # de verdade -- e o relatório trata isso como resultado de interesse
-    # próprio (seção 6, "Auditoria balanceada de quantidade de usuários":
-    # diferenças medianas de recuperação entre 4-2, 5-2, 5-4 usuários). Por
-    # isso o painel volta, ao lado de ambiente, banda e atividade.
     acc_by_users = df_test.groupby('number_of_users')['correct'].mean() * 100
     acc_by_environment = df_test.groupby('environment')['correct'].mean() * 100
     acc_by_band = df_test.groupby('wifi_band')['correct'].mean() * 100
     acc_by_activity = (df_test.groupby('collective_activity')['correct'].mean() * 100).sort_values()
 
     sns.set_theme(style="whitegrid")
-    # Layout 2x2 no lado esquerdo (usuários, ambiente, banda) + um painel
-    # alto e estreito à direita para atividade (9 barras horizontais
-    # precisam de mais altura que os outros três, que têm poucas categorias).
+
     fig = plt.figure(figsize=(19, 10))
     gs = fig.add_gridspec(3, 2, width_ratios=[1, 1.1])
     ax_users = fig.add_subplot(gs[0, 0])

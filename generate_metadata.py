@@ -11,7 +11,6 @@ def generate_metadata():
         "apply_linear_detrending",
         "apply_clipping",
         "apply_butterworth_filter_and_aggregate",
-        # ramo de fase sanitizada (Etapas 14-16 do relatório):
         "project_unit_circle",
         "adjacent_subcarrier_ratio",
         "remove_packet_rotation",

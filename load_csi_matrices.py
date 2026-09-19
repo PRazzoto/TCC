@@ -1,10 +1,7 @@
-# load_csi_matrices.py
 import scipy.io as sio
 import numpy as np
 import os
 
-# Etapa 1 do relatório: "O extrator rejeita entradas com menos de 256
-# pacotes." T é o número de pacotes (primeiro eixo de H, após empilhar).
 MIN_PACOTES = 256
 
 
