@@ -26,46 +26,47 @@ from project_unit_circle import project_unit_circle
 from apply_filter_and_aggregate import apply_filter_and_aggregate
 
 
+def _amplitude_branch(H):
+    A = np.abs(H)
+    A = apply_imputation(A)
+    A = log_compression(A)
+    A = linear_detrending(A)
+    A = mad_clipping(A)
+    return A.reshape(A.shape[0], 9, 30)
+
+
+def _phase_branch(H):
+    U = project_unit_circle(H)
+    R = adjacent_subcarrier_ratio(U)
+    R_c = remove_packet_rotation(R)
+    D = calculate_phase_distance(R_c)
+    return D.reshape(D.shape[0], 9, 30)
+
+
 def process_single_file(args):
     idx_df, label, base_dir = args
-    
+
     H = load_csi_matrix(label, base_dir)
     if H is None: return None
 
     fs = H.shape[0] / 3.0
 
-    # --- RAMO DA AMPLITUDE ---
-    A = np.abs(H) 
-    A = apply_imputation(A)
-    A = log_compression(A)
-    A = linear_detrending(A)
-    A = mad_clipping(A)
-    A = A.reshape(A.shape[0], 9, 30)
-    A_filt = apply_filter_and_aggregate(A)
-    
-    # --- RAMO DA FASE SANITIZADA ---
-    U = project_unit_circle(H)
-    R = adjacent_subcarrier_ratio(U)
-    R_c = remove_packet_rotation(R)
-    D = calculate_phase_distance(R_c)
-    D = D.reshape(D.shape[0], 9, 30)
-    D_filt = apply_filter_and_aggregate(D)
-    
-    features_amplitude, _ = extract_signal_features(A_filt, fs)
-    features_fase, _ = extract_signal_features(D_filt, fs)
+    features = np.concatenate([
+        extract_signal_features(apply_filter_and_aggregate(branch(H)), fs)[0]
+        for branch in (_amplitude_branch, _phase_branch)
+    ])
 
-    features_combinadas = np.concatenate([features_amplitude, features_fase])
-
-    return (idx_df, features_combinadas)
+    return (idx_df, features)
 
 
 def main():
     args = parse_arguments()
     df = process_labels(CSV_PATH, limit=args.limit)
 
-    cached = load_feature_cache(limit=args.limit)
+    cache = load_feature_cache(limit=args.limit)
+    if cache is not None: 
+        X, valid_indices = cache
 
-    if cached is not None: X, valid_indices = cached
     else:
         X = []
         valid_indices = []
